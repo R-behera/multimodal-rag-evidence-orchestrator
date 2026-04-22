@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "\"RAG-Anything: All-in-One RAG Framework\"",
+    "nameWithOwner": "HKUDS/RAG-Anything",
+    "stargazerCount": 17465,
+    "updatedAt": "2026-04-22T20:12:25Z",
+    "url": "https://github.com/HKUDS/RAG-Anything"
+  },
+  "issues": [
+    {
+      "number": 259,
+      "title": "[Feature Request]: Extract OMML equations from DOCX before parser converts them away",
+      "url": "https://github.com/HKUDS/RAG-Anything/issues/259"
+    },
+    {
+      "number": 257,
+      "title": "fix: forward system_prompt parameter in aquery_with_multimodal",
+      "url": "https://github.com/HKUDS/RAG-Anything/issues/257"
+    },
+    {
+      "number": 256,
+      "title": "[Question]:ERROR:Failed to initialize LightRAG instance",
+      "url": "https://github.com/HKUDS/RAG-Anything/issues/256"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 264,
+      "title": "feat: add MiniMax provider support",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/264"
+    },
+    {
+      "number": 263,
+      "title": "fix(examples): preserve embedding kwargs with partial",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/263"
+    },
+    {
+      "number": 262,
+      "title": "feat(omml): add OMML equation extraction utility for DOCX documents (closes #259)",
+      "url": "https://github.com/HKUDS/RAG-Anything/pull/262"
+    }
+  ]
+}
